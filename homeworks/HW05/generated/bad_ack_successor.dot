@@ -1,0 +1,14 @@
+digraph Model {
+  rankdir=LR;
+  start [shape=point];
+  start -> "s0";
+  "s0" [label="s0: idle",style=solid];
+  "s0" -> "s1";
+  "s1" [label="s1: req",style=solid];
+  "s1" -> "s2";
+  "s2" [label="s2: ack",style=solid];
+  "s2" -> "s0";
+  "s2" -> "s1";
+  "s3" [label="s3: error",style=dashed];
+  "s3" -> "s3";
+}

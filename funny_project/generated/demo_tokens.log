@@ -1,0 +1,467 @@
+[
+  {
+    "text": "main",
+    "line": 2,
+    "col": 1
+  },
+  {
+    "text": "(",
+    "line": 2,
+    "col": 5
+  },
+  {
+    "text": "n",
+    "line": 2,
+    "col": 6
+  },
+  {
+    "text": ":",
+    "line": 2,
+    "col": 7
+  },
+  {
+    "text": "int",
+    "line": 2,
+    "col": 8
+  },
+  {
+    "text": ")",
+    "line": 2,
+    "col": 11
+  },
+  {
+    "text": "requires",
+    "line": 2,
+    "col": 13
+  },
+  {
+    "text": "n",
+    "line": 2,
+    "col": 22
+  },
+  {
+    "text": ">=",
+    "line": 2,
+    "col": 24
+  },
+  {
+    "text": "0",
+    "line": 2,
+    "col": 27
+  },
+  {
+    "text": "and",
+    "line": 2,
+    "col": 29
+  },
+  {
+    "text": "n",
+    "line": 2,
+    "col": 33
+  },
+  {
+    "text": "<=",
+    "line": 2,
+    "col": 35
+  },
+  {
+    "text": "1000000",
+    "line": 2,
+    "col": 38
+  },
+  {
+    "text": "returns",
+    "line": 2,
+    "col": 46
+  },
+  {
+    "text": "x",
+    "line": 2,
+    "col": 54
+  },
+  {
+    "text": ":",
+    "line": 2,
+    "col": 55
+  },
+  {
+    "text": "int",
+    "line": 2,
+    "col": 56
+  },
+  {
+    "text": "ensures",
+    "line": 3,
+    "col": 1
+  },
+  {
+    "text": "x",
+    "line": 3,
+    "col": 9
+  },
+  {
+    "text": "*",
+    "line": 3,
+    "col": 10
+  },
+  {
+    "text": "x",
+    "line": 3,
+    "col": 11
+  },
+  {
+    "text": "<=",
+    "line": 3,
+    "col": 13
+  },
+  {
+    "text": "n",
+    "line": 3,
+    "col": 16
+  },
+  {
+    "text": "and",
+    "line": 3,
+    "col": 18
+  },
+  {
+    "text": "(",
+    "line": 3,
+    "col": 22
+  },
+  {
+    "text": "x",
+    "line": 3,
+    "col": 23
+  },
+  {
+    "text": "+",
+    "line": 3,
+    "col": 24
+  },
+  {
+    "text": "1",
+    "line": 3,
+    "col": 25
+  },
+  {
+    "text": ")",
+    "line": 3,
+    "col": 26
+  },
+  {
+    "text": "*",
+    "line": 3,
+    "col": 27
+  },
+  {
+    "text": "(",
+    "line": 3,
+    "col": 28
+  },
+  {
+    "text": "x",
+    "line": 3,
+    "col": 29
+  },
+  {
+    "text": "+",
+    "line": 3,
+    "col": 30
+  },
+  {
+    "text": "1",
+    "line": 3,
+    "col": 31
+  },
+  {
+    "text": ")",
+    "line": 3,
+    "col": 32
+  },
+  {
+    "text": ">",
+    "line": 3,
+    "col": 34
+  },
+  {
+    "text": "n",
+    "line": 3,
+    "col": 36
+  },
+  {
+    "text": "uses",
+    "line": 4,
+    "col": 1
+  },
+  {
+    "text": "y",
+    "line": 4,
+    "col": 6
+  },
+  {
+    "text": ":",
+    "line": 4,
+    "col": 7
+  },
+  {
+    "text": "int",
+    "line": 4,
+    "col": 8
+  },
+  {
+    "text": "{",
+    "line": 5,
+    "col": 1
+  },
+  {
+    "text": "x",
+    "line": 6,
+    "col": 5
+  },
+  {
+    "text": "=",
+    "line": 6,
+    "col": 7
+  },
+  {
+    "text": "0",
+    "line": 6,
+    "col": 9
+  },
+  {
+    "text": ";",
+    "line": 6,
+    "col": 10
+  },
+  {
+    "text": "y",
+    "line": 7,
+    "col": 5
+  },
+  {
+    "text": "=",
+    "line": 7,
+    "col": 7
+  },
+  {
+    "text": "0",
+    "line": 7,
+    "col": 9
+  },
+  {
+    "text": ";",
+    "line": 7,
+    "col": 10
+  },
+  {
+    "text": "while",
+    "line": 8,
+    "col": 5
+  },
+  {
+    "text": "(",
+    "line": 8,
+    "col": 11
+  },
+  {
+    "text": "y",
+    "line": 8,
+    "col": 12
+  },
+  {
+    "text": "<=",
+    "line": 8,
+    "col": 14
+  },
+  {
+    "text": "n",
+    "line": 8,
+    "col": 17
+  },
+  {
+    "text": ")",
+    "line": 8,
+    "col": 18
+  },
+  {
+    "text": "invariant",
+    "line": 8,
+    "col": 20
+  },
+  {
+    "text": "y",
+    "line": 8,
+    "col": 30
+  },
+  {
+    "text": "==",
+    "line": 8,
+    "col": 32
+  },
+  {
+    "text": "x",
+    "line": 8,
+    "col": 35
+  },
+  {
+    "text": "*",
+    "line": 8,
+    "col": 36
+  },
+  {
+    "text": "x",
+    "line": 8,
+    "col": 37
+  },
+  {
+    "text": "and",
+    "line": 8,
+    "col": 39
+  },
+  {
+    "text": "x",
+    "line": 8,
+    "col": 43
+  },
+  {
+    "text": ">=",
+    "line": 8,
+    "col": 45
+  },
+  {
+    "text": "0",
+    "line": 8,
+    "col": 48
+  },
+  {
+    "text": "{",
+    "line": 8,
+    "col": 50
+  },
+  {
+    "text": "y",
+    "line": 9,
+    "col": 9
+  },
+  {
+    "text": "=",
+    "line": 9,
+    "col": 11
+  },
+  {
+    "text": "y",
+    "line": 9,
+    "col": 13
+  },
+  {
+    "text": "+",
+    "line": 9,
+    "col": 15
+  },
+  {
+    "text": "2",
+    "line": 9,
+    "col": 17
+  },
+  {
+    "text": "*",
+    "line": 9,
+    "col": 18
+  },
+  {
+    "text": "x",
+    "line": 9,
+    "col": 19
+  },
+  {
+    "text": "+",
+    "line": 9,
+    "col": 21
+  },
+  {
+    "text": "1",
+    "line": 9,
+    "col": 23
+  },
+  {
+    "text": ";",
+    "line": 9,
+    "col": 24
+  },
+  {
+    "text": "x",
+    "line": 10,
+    "col": 9
+  },
+  {
+    "text": "=",
+    "line": 10,
+    "col": 11
+  },
+  {
+    "text": "x",
+    "line": 10,
+    "col": 13
+  },
+  {
+    "text": "+",
+    "line": 10,
+    "col": 15
+  },
+  {
+    "text": "1",
+    "line": 10,
+    "col": 17
+  },
+  {
+    "text": ";",
+    "line": 10,
+    "col": 18
+  },
+  {
+    "text": "}",
+    "line": 11,
+    "col": 5
+  },
+  {
+    "text": "x",
+    "line": 12,
+    "col": 5
+  },
+  {
+    "text": "=",
+    "line": 12,
+    "col": 7
+  },
+  {
+    "text": "x",
+    "line": 12,
+    "col": 9
+  },
+  {
+    "text": "-",
+    "line": 12,
+    "col": 11
+  },
+  {
+    "text": "1",
+    "line": 12,
+    "col": 13
+  },
+  {
+    "text": ";",
+    "line": 12,
+    "col": 14
+  },
+  {
+    "text": "}",
+    "line": 13,
+    "col": 1
+  },
+  {
+    "text": "<eof>",
+    "line": 14,
+    "col": 1
+  }
+]

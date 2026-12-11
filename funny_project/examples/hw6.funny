@@ -1,0 +1,15 @@
+function count(a:array<int>, x:int) returns c:int {
+    var i:int=0; var n:int=length(a); c=0;
+    while (i<n) { if (a[i]==x) { c=c+1; } i=i+1; }
+}
+function minimum(a:array<int>) returns m:int requires length(a)>0 {
+    var i:int=1; var n:int=length(a); m=a[0];
+    while (i<n) { if (a[i]<m) { m=a[i]; } i=i+1; }
+}
+function copyPos(a:array<int>, buffer:array<int>) returns b:array<int> {
+    var i:int=0; var j:int=0; var n:int=length(a); b=buffer;
+    while (i<n) { if (a[i]>0) { b[j]=a[i]; j=j+1; } i=i+1; }
+}
+function max3(x:int,y:int,z:int) returns m:int {
+    m=x; if(y>m) { m=y; } if(z>m) { m=z; }
+}

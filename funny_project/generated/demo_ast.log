@@ -1,0 +1,435 @@
+{
+  "functions": [
+    {
+      "k": "function",
+      "pos": "2:1",
+      "name": "main",
+      "params": [
+        [
+          "n",
+          "int",
+          "2:6"
+        ]
+      ],
+      "returns": [
+        [
+          "x",
+          "int",
+          "2:54"
+        ]
+      ],
+      "requires": {
+        "k": "bin",
+        "pos": "2:29",
+        "op": "and",
+        "a": {
+          "k": "bin",
+          "pos": "2:24",
+          "op": ">=",
+          "a": {
+            "k": "id",
+            "pos": "2:22",
+            "name": "n",
+            "u": "v1",
+            "ty": "int"
+          },
+          "b": {
+            "k": "int",
+            "pos": "2:27",
+            "value": 0,
+            "ty": "int"
+          },
+          "ty": "bool"
+        },
+        "b": {
+          "k": "bin",
+          "pos": "2:35",
+          "op": "<=",
+          "a": {
+            "k": "id",
+            "pos": "2:33",
+            "name": "n",
+            "u": "v1",
+            "ty": "int"
+          },
+          "b": {
+            "k": "int",
+            "pos": "2:38",
+            "value": 1000000,
+            "ty": "int"
+          },
+          "ty": "bool"
+        },
+        "ty": "bool"
+      },
+      "ensures": {
+        "k": "bin",
+        "pos": "3:18",
+        "op": "and",
+        "a": {
+          "k": "bin",
+          "pos": "3:13",
+          "op": "<=",
+          "a": {
+            "k": "bin",
+            "pos": "3:10",
+            "op": "*",
+            "a": {
+              "k": "id",
+              "pos": "3:9",
+              "name": "x",
+              "u": "v2",
+              "ty": "int"
+            },
+            "b": {
+              "k": "id",
+              "pos": "3:11",
+              "name": "x",
+              "u": "v2",
+              "ty": "int"
+            },
+            "ty": "int"
+          },
+          "b": {
+            "k": "id",
+            "pos": "3:16",
+            "name": "n",
+            "u": "v1",
+            "ty": "int"
+          },
+          "ty": "bool"
+        },
+        "b": {
+          "k": "bin",
+          "pos": "3:34",
+          "op": ">",
+          "a": {
+            "k": "bin",
+            "pos": "3:27",
+            "op": "*",
+            "a": {
+              "k": "bin",
+              "pos": "3:24",
+              "op": "+",
+              "a": {
+                "k": "id",
+                "pos": "3:23",
+                "name": "x",
+                "u": "v2",
+                "ty": "int"
+              },
+              "b": {
+                "k": "int",
+                "pos": "3:25",
+                "value": 1,
+                "ty": "int"
+              },
+              "ty": "int"
+            },
+            "b": {
+              "k": "bin",
+              "pos": "3:30",
+              "op": "+",
+              "a": {
+                "k": "id",
+                "pos": "3:29",
+                "name": "x",
+                "u": "v2",
+                "ty": "int"
+              },
+              "b": {
+                "k": "int",
+                "pos": "3:31",
+                "value": 1,
+                "ty": "int"
+              },
+              "ty": "int"
+            },
+            "ty": "int"
+          },
+          "b": {
+            "k": "id",
+            "pos": "3:36",
+            "name": "n",
+            "u": "v1",
+            "ty": "int"
+          },
+          "ty": "bool"
+        },
+        "ty": "bool"
+      },
+      "uses": [
+        [
+          "y",
+          "int",
+          "4:6"
+        ]
+      ],
+      "body": {
+        "k": "block",
+        "pos": "5:1",
+        "ss": [
+          {
+            "k": "assign",
+            "pos": "6:5",
+            "lhs": [
+              {
+                "k": "id",
+                "pos": "6:5",
+                "name": "x",
+                "u": "v2",
+                "ty": "int"
+              }
+            ],
+            "value": {
+              "k": "int",
+              "pos": "6:9",
+              "value": 0,
+              "ty": "int"
+            }
+          },
+          {
+            "k": "assign",
+            "pos": "7:5",
+            "lhs": [
+              {
+                "k": "id",
+                "pos": "7:5",
+                "name": "y",
+                "u": "v3",
+                "ty": "int"
+              }
+            ],
+            "value": {
+              "k": "int",
+              "pos": "7:9",
+              "value": 0,
+              "ty": "int"
+            }
+          },
+          {
+            "k": "while",
+            "pos": "8:5",
+            "cond": {
+              "k": "bin",
+              "pos": "8:14",
+              "op": "<=",
+              "a": {
+                "k": "id",
+                "pos": "8:12",
+                "name": "y",
+                "u": "v3",
+                "ty": "int"
+              },
+              "b": {
+                "k": "id",
+                "pos": "8:17",
+                "name": "n",
+                "u": "v1",
+                "ty": "int"
+              },
+              "ty": "bool"
+            },
+            "invariant": {
+              "k": "bin",
+              "pos": "8:39",
+              "op": "and",
+              "a": {
+                "k": "bin",
+                "pos": "8:32",
+                "op": "==",
+                "a": {
+                  "k": "id",
+                  "pos": "8:30",
+                  "name": "y",
+                  "u": "v3",
+                  "ty": "int"
+                },
+                "b": {
+                  "k": "bin",
+                  "pos": "8:36",
+                  "op": "*",
+                  "a": {
+                    "k": "id",
+                    "pos": "8:35",
+                    "name": "x",
+                    "u": "v2",
+                    "ty": "int"
+                  },
+                  "b": {
+                    "k": "id",
+                    "pos": "8:37",
+                    "name": "x",
+                    "u": "v2",
+                    "ty": "int"
+                  },
+                  "ty": "int"
+                },
+                "ty": "bool"
+              },
+              "b": {
+                "k": "bin",
+                "pos": "8:45",
+                "op": ">=",
+                "a": {
+                  "k": "id",
+                  "pos": "8:43",
+                  "name": "x",
+                  "u": "v2",
+                  "ty": "int"
+                },
+                "b": {
+                  "k": "int",
+                  "pos": "8:48",
+                  "value": 0,
+                  "ty": "int"
+                },
+                "ty": "bool"
+              },
+              "ty": "bool"
+            },
+            "body": {
+              "k": "block",
+              "pos": "8:50",
+              "ss": [
+                {
+                  "k": "assign",
+                  "pos": "9:9",
+                  "lhs": [
+                    {
+                      "k": "id",
+                      "pos": "9:9",
+                      "name": "y",
+                      "u": "v3",
+                      "ty": "int"
+                    }
+                  ],
+                  "value": {
+                    "k": "bin",
+                    "pos": "9:21",
+                    "op": "+",
+                    "a": {
+                      "k": "bin",
+                      "pos": "9:15",
+                      "op": "+",
+                      "a": {
+                        "k": "id",
+                        "pos": "9:13",
+                        "name": "y",
+                        "u": "v3",
+                        "ty": "int"
+                      },
+                      "b": {
+                        "k": "bin",
+                        "pos": "9:18",
+                        "op": "*",
+                        "a": {
+                          "k": "int",
+                          "pos": "9:17",
+                          "value": 2,
+                          "ty": "int"
+                        },
+                        "b": {
+                          "k": "id",
+                          "pos": "9:19",
+                          "name": "x",
+                          "u": "v2",
+                          "ty": "int"
+                        },
+                        "ty": "int"
+                      },
+                      "ty": "int"
+                    },
+                    "b": {
+                      "k": "int",
+                      "pos": "9:23",
+                      "value": 1,
+                      "ty": "int"
+                    },
+                    "ty": "int"
+                  }
+                },
+                {
+                  "k": "assign",
+                  "pos": "10:9",
+                  "lhs": [
+                    {
+                      "k": "id",
+                      "pos": "10:9",
+                      "name": "x",
+                      "u": "v2",
+                      "ty": "int"
+                    }
+                  ],
+                  "value": {
+                    "k": "bin",
+                    "pos": "10:15",
+                    "op": "+",
+                    "a": {
+                      "k": "id",
+                      "pos": "10:13",
+                      "name": "x",
+                      "u": "v2",
+                      "ty": "int"
+                    },
+                    "b": {
+                      "k": "int",
+                      "pos": "10:17",
+                      "value": 1,
+                      "ty": "int"
+                    },
+                    "ty": "int"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "k": "assign",
+            "pos": "12:5",
+            "lhs": [
+              {
+                "k": "id",
+                "pos": "12:5",
+                "name": "x",
+                "u": "v2",
+                "ty": "int"
+              }
+            ],
+            "value": {
+              "k": "bin",
+              "pos": "12:11",
+              "op": "-",
+              "a": {
+                "k": "id",
+                "pos": "12:9",
+                "name": "x",
+                "u": "v2",
+                "ty": "int"
+              },
+              "b": {
+                "k": "int",
+                "pos": "12:13",
+                "value": 1,
+                "ty": "int"
+              },
+              "ty": "int"
+            }
+          }
+        ]
+      },
+      "pu": [
+        "v1"
+      ],
+      "ru": [
+        "v2"
+      ],
+      "types": {
+        "v1": "int",
+        "v2": "int",
+        "v3": "int"
+      }
+    }
+  ],
+  "formulas": []
+}

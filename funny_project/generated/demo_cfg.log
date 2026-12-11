@@ -1,0 +1,11 @@
+digraph CFG {
+node [shape=box];
+B0 [label="B0\n{\"op\": \"copy\", \"dst\": \"v2\", \"args\": [{\"const\": 0}]}\n{\"op\": \"copy\", \"dst\": \"v3\", \"args\": [{\"const\": 0}]}"];
+B0 -> B1;
+B1 [label="B1\n{\"op\": \"label\", \"label\": \"L1\"}\n{\"op\": \"bin\", \"dst\": \"t3\", \"args\": [{\"var\": \"v3\"}, {\"var\": \"v1\"}], \"operator\": \"<=\"}\n{\"op\": \"branch\", \"args\": [{\"var\": \"t3\"}], \"targets\": [\"L2\", \"L3\"]}"];
+B1 -> B2;
+B1 -> B3;
+B2 [label="B2\n{\"op\": \"label\", \"label\": \"L2\"}\n{\"op\": \"bin\", \"dst\": \"t5\", \"args\": [{\"const\": 2}, {\"var\": \"v2\"}], \"operator\": \"*\"}\n{\"op\": \"bin\", \"dst\": \"t4\", \"args\": [{\"var\": \"v3\"}, {\"var\": \"t5\"}], \"operator\": \"+\"}\n{\"op\": \"bin\", \"dst\": \"t6\", \"args\": [{\"var\": \"t4\"}, {\"const\": 1}], \"operator\": \"+\"}\n{\"op\": \"copy\", \"dst\": \"v3\", \"args\": [{\"var\": \"t6\"}]}\n{\"op\": \"bin\", \"dst\": \"t7\", \"args\": [{\"var\": \"v2\"}, {\"const\": 1}], \"operator\": \"+\"}\n{\"op\": \"copy\", \"dst\": \"v2\", \"args\": [{\"var\": \"t7\"}]}\n{\"op\": \"jump\", \"target\": \"L1\"}"];
+B2 -> B1;
+B3 [label="B3\n{\"op\": \"label\", \"label\": \"L3\"}\n{\"op\": \"bin\", \"dst\": \"t8\", \"args\": [{\"var\": \"v2\"}, {\"const\": 1}], \"operator\": \"-\"}\n{\"op\": \"copy\", \"dst\": \"v2\", \"args\": [{\"var\": \"t8\"}]}\n{\"op\": \"return\", \"args\": [{\"var\": \"v2\"}]}"];
+}

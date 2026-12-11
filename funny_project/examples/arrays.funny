@@ -1,0 +1,8 @@
+change(a:int[]) returns b:int[] {
+    b = a;
+    b[0] = 99;
+}
+main(a:int[]) returns r:int uses b:int[] {
+    b = change(a);
+    r = a[0]*1000 + b[0];
+}

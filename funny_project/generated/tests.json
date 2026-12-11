@@ -1,0 +1,9 @@
+{
+  "tests": 20,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "jvm_status": "passed",
+  "acceptance_passed": true,
+  "python_tests_ok": true
+}

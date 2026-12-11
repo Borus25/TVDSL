@@ -1,0 +1,25 @@
+test_arity (test_project.FrontendTests.test_arity) ... ok
+test_assert (test_project.FrontendTests.test_assert) ... ok
+test_cfg (test_project.FrontendTests.test_cfg) ... ok
+test_cp_structure (test_project.FrontendTests.test_cp_structure) ... ok
+test_division_sign (test_project.FrontendTests.test_division_sign) ... ok
+test_examples (test_project.FrontendTests.test_examples) ... ok
+test_formula (test_project.FrontendTests.test_formula) ... ok
+test_golden (test_project.FrontendTests.test_golden) ... ok
+test_immutable_scalar (test_project.FrontendTests.test_immutable_scalar) ... ok
+test_inference (test_project.FrontendTests.test_inference) ... ok
+test_min_literal (test_project.FrontendTests.test_min_literal) ... ok
+test_negatives (test_project.FrontendTests.test_negatives) ... ok
+test_overflow (test_project.FrontendTests.test_overflow) ... ok
+test_quantifier (test_project.FrontendTests.test_quantifier) ... ok
+test_shortcircuit (test_project.FrontendTests.test_shortcircuit) ... ok
+test_syntax (test_project.FrontendTests.test_syntax) ... ok
+test_tuple (test_project.FrontendTests.test_tuple) ... ok
+test_exceptions (test_project.JVMTests.test_exceptions) ... ok
+test_positive (test_project.JVMTests.test_positive) ... ok
+test_runtime_asserts (test_project.JVMTests.test_runtime_asserts) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 33.152s
+
+OK

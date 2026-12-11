@@ -1,0 +1,5 @@
+divide(a:int, b:int) returns q:int, r:int { q = a/b; r = a-q*b; }
+main(a:int, b:int) returns r:int uses q:int, rem:int {
+    q, rem = divide(a,b);
+    r = q*100+rem;
+}

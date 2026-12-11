@@ -1,0 +1,35 @@
+{
+  "results": [
+    {
+      "hw": "HW01",
+      "status": "passed",
+      "exit": 0
+    },
+    {
+      "hw": "HW02",
+      "status": "passed",
+      "exit": 0
+    },
+    {
+      "hw": "HW03",
+      "status": "passed",
+      "exit": 0
+    },
+    {
+      "hw": "HW04",
+      "status": "passed",
+      "exit": 0
+    },
+    {
+      "hw": "HW05",
+      "status": "passed",
+      "exit": 0
+    },
+    {
+      "hw": "HW06",
+      "status": "passed",
+      "exit": 0
+    }
+  ],
+  "test_inputs_unchanged": true
+}

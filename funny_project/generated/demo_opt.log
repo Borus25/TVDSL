@@ -1,0 +1,193 @@
+{
+  "format": "funny-project-ir/1",
+  "functions": [
+    {
+      "name": "main",
+      "params": [
+        "v1"
+      ],
+      "param_types": [
+        "int"
+      ],
+      "return_types": [
+        "int"
+      ],
+      "types": {
+        "v1": "int",
+        "v2": "int",
+        "v3": "int",
+        "t3": "bool",
+        "t4": "int",
+        "t5": "int",
+        "t6": "int",
+        "t7": "int",
+        "t8": "int"
+      },
+      "code": [
+        {
+          "op": "copy",
+          "dst": "v2",
+          "args": [
+            {
+              "const": 0
+            }
+          ]
+        },
+        {
+          "op": "copy",
+          "dst": "v3",
+          "args": [
+            {
+              "const": 0
+            }
+          ]
+        },
+        {
+          "op": "label",
+          "label": "L1",
+          "args": []
+        },
+        {
+          "op": "bin",
+          "dst": "t3",
+          "args": [
+            {
+              "var": "v3"
+            },
+            {
+              "var": "v1"
+            }
+          ],
+          "operator": "<="
+        },
+        {
+          "op": "branch",
+          "args": [
+            {
+              "var": "t3"
+            }
+          ],
+          "targets": [
+            "L2",
+            "L3"
+          ]
+        },
+        {
+          "op": "label",
+          "label": "L2",
+          "args": []
+        },
+        {
+          "op": "bin",
+          "dst": "t5",
+          "args": [
+            {
+              "const": 2
+            },
+            {
+              "var": "v2"
+            }
+          ],
+          "operator": "*"
+        },
+        {
+          "op": "bin",
+          "dst": "t4",
+          "args": [
+            {
+              "var": "v3"
+            },
+            {
+              "var": "t5"
+            }
+          ],
+          "operator": "+"
+        },
+        {
+          "op": "bin",
+          "dst": "t6",
+          "args": [
+            {
+              "var": "t4"
+            },
+            {
+              "const": 1
+            }
+          ],
+          "operator": "+"
+        },
+        {
+          "op": "copy",
+          "dst": "v3",
+          "args": [
+            {
+              "var": "t6"
+            }
+          ]
+        },
+        {
+          "op": "bin",
+          "dst": "t7",
+          "args": [
+            {
+              "var": "v2"
+            },
+            {
+              "const": 1
+            }
+          ],
+          "operator": "+"
+        },
+        {
+          "op": "copy",
+          "dst": "v2",
+          "args": [
+            {
+              "var": "t7"
+            }
+          ]
+        },
+        {
+          "op": "jump",
+          "target": "L1",
+          "args": []
+        },
+        {
+          "op": "label",
+          "label": "L3",
+          "args": []
+        },
+        {
+          "op": "bin",
+          "dst": "t8",
+          "args": [
+            {
+              "var": "v2"
+            },
+            {
+              "const": 1
+            }
+          ],
+          "operator": "-"
+        },
+        {
+          "op": "copy",
+          "dst": "v2",
+          "args": [
+            {
+              "var": "t8"
+            }
+          ]
+        },
+        {
+          "op": "return",
+          "args": [
+            {
+              "var": "v2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

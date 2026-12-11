@@ -1,0 +1,13 @@
+// Course spelling; all stages demonstrated on one module.
+main(n:int) requires n >= 0 and n <= 1000000 returns x:int
+ensures x*x <= n and (x+1)*(x+1) > n
+uses y:int
+{
+    x = 0;
+    y = 0;
+    while (y <= n) invariant y == x*x and x >= 0 {
+        y = y + 2*x + 1;
+        x = x + 1;
+    }
+    x = x - 1;
+}

@@ -1,0 +1,14 @@
+digraph Model {
+  rankdir=LR;
+  start [shape=point];
+  start -> "b0";
+  "b0" [label="b0: ",style=solid];
+  "b0" -> "b1";
+  "b1" [label="b1: ",style=solid];
+  "b1" -> "b2";
+  "b1" -> "b3";
+  "b2" [label="b2: ",style=solid];
+  "b2" -> "b1";
+  "b3" [label="b3: done",style=solid];
+  "b3" -> "b3";
+}

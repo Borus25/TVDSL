@@ -1,0 +1,71 @@
+Токен-спецификаций: 38
+Состояний в объединённом NFA (Thompson):  222
+Состояний в ДКА (subset construction):    98
+Состояний в минимизированном ДКА (Hopcroft): 95
+
+=== Прогон тестов на ПОЛНОМ ДКА ===
+[OK  ] empty_string  input=''
+[OK  ] only_spaces  input='    '
+[OK  ] only_tabs  input='\t\t\t'
+[OK  ] only_crlf  input='\r\n\r\n'
+[OK  ] mixed_whitespace  input=' \t\r\n \t '
+[OK  ] int_zero  input='0'
+[OK  ] int_double_zero_is_two_tokens  input='00'
+[OK  ] int_zero_one_is_two_tokens  input='01'
+[OK  ] int_normal  input='123'
+[OK  ] int_no_leading_zero_ok  input='907'
+[OK  ] ident_simple  input='x'
+[OK  ] ident_with_underscore  input='_my_var_1'
+[OK  ] ident_leading_underscore_digits  input='__2fast__'
+[OK  ] ident_cannot_start_with_digit  input='2fast'
+[OK  ] keywords_all  input='function returns while if else assert assume invariant length'
+[OK  ] keyword_prefix_is_still_ident  input='functions iffy lengths'
+[OK  ] delimiters  input='()[]{},;'
+[OK  ] operators_all  input='+ - * / == != <= >= < > ='
+[OK  ] operators_no_spaces_maximal_munch  input='===!=<=>=<>'
+[OK  ] comment_to_end_of_line  input='x = 1; // this is a comment\ny = 2;'
+[OK  ] comment_at_eof_no_newline  input='x; // trailing comment, no newline'
+[OK  ] empty_comment  input='//\nx'
+[OK  ] slash_vs_comment  input='a / b // comment'
+[OK  ] full_function_snippet  input='function max(a, b) returns (r) { if (a >= b) { r = a; } else { r = b; } assert r >= a; }'
+[OK  ] non_ascii_hits_trap  input='x = ф;'
+[OK  ] non_ascii_emoji  input='y🙂'
+[OK  ] unknown_symbol_at  input='a @ b'
+[OK  ] unknown_symbol_dollar_and_backtick  input='$x`'
+[OK  ] invariant_keyword_and_length  input='invariant length(a) >= 0;'
+
+29/29 tests passed
+
+=== Прогон тестов на МИНИМИЗИРОВАННОМ ДКА ===
+[OK  ] empty_string  input=''
+[OK  ] only_spaces  input='    '
+[OK  ] only_tabs  input='\t\t\t'
+[OK  ] only_crlf  input='\r\n\r\n'
+[OK  ] mixed_whitespace  input=' \t\r\n \t '
+[OK  ] int_zero  input='0'
+[OK  ] int_double_zero_is_two_tokens  input='00'
+[OK  ] int_zero_one_is_two_tokens  input='01'
+[OK  ] int_normal  input='123'
+[OK  ] int_no_leading_zero_ok  input='907'
+[OK  ] ident_simple  input='x'
+[OK  ] ident_with_underscore  input='_my_var_1'
+[OK  ] ident_leading_underscore_digits  input='__2fast__'
+[OK  ] ident_cannot_start_with_digit  input='2fast'
+[OK  ] keywords_all  input='function returns while if else assert assume invariant length'
+[OK  ] keyword_prefix_is_still_ident  input='functions iffy lengths'
+[OK  ] delimiters  input='()[]{},;'
+[OK  ] operators_all  input='+ - * / == != <= >= < > ='
+[OK  ] operators_no_spaces_maximal_munch  input='===!=<=>=<>'
+[OK  ] comment_to_end_of_line  input='x = 1; // this is a comment\ny = 2;'
+[OK  ] comment_at_eof_no_newline  input='x; // trailing comment, no newline'
+[OK  ] empty_comment  input='//\nx'
+[OK  ] slash_vs_comment  input='a / b // comment'
+[OK  ] full_function_snippet  input='function max(a, b) returns (r) { if (a >= b) { r = a; } else { r = b; } assert r >= a; }'
+[OK  ] non_ascii_hits_trap  input='x = ф;'
+[OK  ] non_ascii_emoji  input='y🙂'
+[OK  ] unknown_symbol_at  input='a @ b'
+[OK  ] unknown_symbol_dollar_and_backtick  input='$x`'
+[OK  ] invariant_keyword_and_length  input='invariant length(a) >= 0;'
+
+29/29 tests passed
+
